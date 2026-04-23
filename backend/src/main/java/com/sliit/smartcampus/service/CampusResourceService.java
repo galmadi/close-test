@@ -16,7 +16,7 @@ import java.util.List;
 @RequiredArgsConstructor
 public class CampusResourceService {
 
-    private static final int MAX_CAPACITY = 5022;
+    private static final int MAX_CAPACITY = 5023;
 
     private final CampusResourceRepository campusResourceRepository;
 
