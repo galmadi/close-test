@@ -5,4 +5,4 @@ import java.time.Instant;
 public record BookingTimeUpdateRequest(Instant startTime, Instant endTime) {
 }
 
-// pass 5
+// pass 6
