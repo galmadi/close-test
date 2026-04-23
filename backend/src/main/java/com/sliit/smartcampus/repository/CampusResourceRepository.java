@@ -10,4 +10,4 @@ public interface CampusResourceRepository extends MongoRepository<CampusResource
 
 // pass 18
 
-// pass 7
+// pass 8
