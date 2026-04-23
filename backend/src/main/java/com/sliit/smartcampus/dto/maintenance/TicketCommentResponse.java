@@ -27,3 +27,5 @@ public record TicketCommentResponse(
 // pass 12
 
 // pass 10
+
+// pass 17
